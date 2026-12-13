@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------------
+# Netflix Data Intelligence — Python dependencies
+# Tested with Python 3.13 on Windows; also runs on macOS / Linux.
+# ---------------------------------------------------------------------------
+
+# Core data stack
+pandas>=2.2,<4
+numpy>=1.26,<3
+
+# Visualisation (Plotly powers the interactive dashboard; Matplotlib and
+# Seaborn power the exportable static report in src/netflix_intel/reporting.py)
+plotly>=5.20,<8
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+# Plotly OLS trendlines (used by the optional catalogue scatter chart)
+statsmodels>=0.14,<1
+
+# Dashboard
+streamlit>=1.50,<2
+
+# Test suite
+pytest>=8.0,<9

@@ -1,0 +1,12 @@
+# Normalise line endings across platforms (CI runs on Linux).
+* text=auto eol=lf
+
+# Binary assets must never be line-ending converted.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+
+# The dataset is a plain CSV; keep it as-is.
+*.csv -text
